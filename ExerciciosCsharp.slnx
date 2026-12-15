@@ -1,4 +1,5 @@
 <Solution>
+  <Folder Name="/ExerciciosAvalonia/" />
   <Folder Name="/ExerciciosMenu/">
     <Project Path="ExerciciosMenu/Ex01CentralControleDrones/Ex01CentralControleDrones.csproj" />
     <Project Path="ExerciciosMenu/Ex02EstacaoMonitoramentoClimatico/Ex02EstacaoMonitoramentoClimatico.csproj" />

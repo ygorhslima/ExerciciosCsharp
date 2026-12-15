@@ -47,7 +47,7 @@ Exemplos de dados da região de pernambuco
 Código	Região	Temperatura	Umidade	Vento	Status
 101	Recife	32.5°C	65%	18.5 km/h	Ativo
 102	Petrolina	38.7°C	25%	12.0 km/h	Ativo
-103	Caruaru	29.3°C	45%	20.0 km/h	Ativo
+103	Caruaru	29.3°C	45%	20.0 km/h	Ativo-
 104	Garanhuns	27.0°C	28%	15.5 km/h	Ativo
 105	Olinda	34.2°C	72%	16.0 km/h	Ativo
 106	Serra Talhada	39.5°C	22%	10.5 km/h	Ativo

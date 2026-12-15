@@ -13,6 +13,7 @@ public class SensorClimatico
 
     public void Info()
     {
+        Console.WriteLine("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=");
         Console.WriteLine($"""
         Codigo do sensor: {CodigoSensor}
         Nome da região: {NomeRegiao}
@@ -21,5 +22,6 @@ public class SensorClimatico
         Velocidade do vento: {VelocidadeVento}km/h
         status: {(Status ? "Ativo" : "Inativo")}
         """);
+        Console.WriteLine("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=");
     }
 }
