@@ -3,5 +3,6 @@
   <Folder Name="/ExerciciosMenu/">
     <Project Path="ExerciciosMenu/Ex01CentralControleDrones/Ex01CentralControleDrones.csproj" />
     <Project Path="ExerciciosMenu/Ex02EstacaoMonitoramentoClimatico/Ex02EstacaoMonitoramentoClimatico.csproj" />
+    <Project Path="ExerciciosMenu/Ex03GerenciadorExpedicoesArqueologicas/Ex03GerenciadorExpedicoesArqueologicas.csproj" />
   </Folder>
 </Solution>
