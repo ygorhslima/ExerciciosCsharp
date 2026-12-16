@@ -1,0 +1,31 @@
+
+# Autores
+GET http://localhost:5286/api/autor/ListarAutores
+
+####
+
+GET http://localhost:5286/api/autor/BuscarAutorPorId/4
+
+###
+
+GET http://localhost:5286/api/autor/BuscarAutorPorIdLivro/2
+
+###
+
+POST http://localhost:5286/api/autor/CriarAutor
+Content-Type: application/json
+
+{
+    "nome": "AutorE",
+    "sobrenome": "SobrenomeE"
+}
+
+
+### 
+
+
+PUT http://localhost:5286/api/autor/EditarAutor
+
+###
+
+DELETE http://localhost:5286/api/autor/ExcluirAutor/1

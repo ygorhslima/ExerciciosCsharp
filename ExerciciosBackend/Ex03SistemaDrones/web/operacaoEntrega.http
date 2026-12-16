@@ -1,0 +1,24 @@
+@endpoint = http://localhost:5144
+
+#### OPERAÇÕES
+
+### Iniciar uma operação de entrega
+POST {{endpoint}}/api/operacoes
+
+### Listar todas as operações
+GET {{endpoint}}/api/operacoes
+
+###	Buscar operação por ID
+GET {{endpoint}}/api/operacoes/{id}
+
+### Listar operações de um drone
+GET {{endpoint}}/api/operacoes/drone/{droneId}
+
+### Listar operacoes em andamento
+GET {{endpoint}}/api/operacoes/ativas
+
+### Finalizar uma operação 
+PATCH {{endpoint}}/api/operacoes/{id}/finalizar
+
+### Cancelar uma operação
+PATCH {{endpoint}}/api/operacoes/{id}/cancelar

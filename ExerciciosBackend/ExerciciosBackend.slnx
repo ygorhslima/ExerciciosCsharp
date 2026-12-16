@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/03EscolaApi/" />
+  <Project Path="01ProjetoDBZ/01ProjetoDBZ.csproj" />
+  <Project Path="02BibliotecaLivros/02BibliotecaLivros.csproj" />
+  <Project Path="Ex03SistemaDrones/Ex03SistemaDrones.csproj" />
+</Solution>

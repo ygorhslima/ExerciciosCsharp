@@ -1,0 +1,42 @@
+@endpoint = http://localhost:5144
+
+### Cadastrar drones.
+POST {{endpoint}}/api/drone/cadastrar
+Content-Type: application/json
+
+{
+  "codigo": "DRN002",
+  "modelo": "Mavic 3",
+  "fabricante": "DJI",
+  "capacidadeCarga": 3,
+  "nivelBateria": 80
+}
+
+### Listar drones.
+GET {{endpoint}}/api/drone/listar_todos
+
+### Buscar drone por código.
+GET {{endpoint}}/api/drone/listar_por_id/4
+
+### Atualizar informações.
+PUT {{endpoint}}/api/drone/atualizar_informacoes/4
+Content-Type: application/json
+
+{
+  "id":4,
+  "codigo": "DRN004",
+  "modelo": "Matrice 400",
+  "fabricante": "DJI",
+  "capacidadeCarga": 5.0,
+  "nivelBateria": 100
+}
+
+### Excluir drones.
+DELETE {{endpoint}}/api/drone/excluir_drone/2
+
+### Recarregar bateria.
+PUT {{endpoint}}/api/drone/recarregar_bateria_drone/20
+
+
+### Identificar drones com bateria baixa.
+GET {{endpoint}}/api/drone/listar_drones_com_bateria_baixa/

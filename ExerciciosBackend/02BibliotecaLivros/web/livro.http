@@ -1,0 +1,37 @@
+# Livros
+
+GET http://localhost:5286/api/livro/ListarLivros
+
+###
+
+GET http://localhost:5286/api/livro/ListarLivrosPorId/1
+
+###
+
+GET http://localhost:5286/api/livro/BuscarLivroPorIdAutor/2
+
+###
+
+POST http://localhost:5286/api/livro/CriarLivros
+Content-Type: application/json
+
+{
+    "titulo":"1984",
+    "autorId":4
+}
+
+###
+
+PUT http://localhost:5286/api/livro/EditarLivro
+
+### 
+
+DELETE http://localhost:5286/api/livro/ExcluirLivro/9
+###
+
+
+DELETE http://localhost:5286/api/livro/ExcluirLivro/8
+###
+
+DELETE http://localhost:5286/api/livro/ExcluirLivro/7
+

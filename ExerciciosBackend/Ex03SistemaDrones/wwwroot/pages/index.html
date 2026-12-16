@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/index.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Sistema de drones</h1>
+    </header>
+    
+    <div class="formulario">
+      <form method="post" id="form-drone">
+        <legend>Cadastre um novo drone</legend>
+        <div>
+          <label for="codigo">codigo: </label>
+          <input
+            type="text"
+            id="codigo"
+            placeholder="Exemplo: DRN001"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="modelo">modelo: </label>
+          <input
+            type="text"
+            id="modelo"
+            placeholder="Exemplo: Phantom 4"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="fabricante">fabricante</label>
+          <input
+            type="text"
+            id="fabricante"
+            placeholder="Exemplo: DJI"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="capacidadeCarga">capacidade Carga: </label>
+          <input
+            type="number"
+            id="capacidadeCarga"
+            placeholder="Exemplo: 2.5"
+            step="0.1"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="nivelBateria">Nível de bateria: </label>
+          <input
+            type="number"
+            id="nivelBateria"
+            placeholder="Exemplo: 95"
+            min="0"
+            max="100"
+            required
+          />
+        </div>
+
+        <input type="submit" value="Cadastrar" />
+      </form>
+    </div>
+
+
+    <input type="text" placeholder="pesquisar drone">
+    <button>Filtrar Drones com bateria baixa</button>
+    <table>
+      <caption>lista de drones</caption>
+      <thead>
+        <tr>
+          <th>Id</th>
+          <th>codigo</th>
+          <th>modelo</th>
+          <th>fabricante</th>
+          <th>Capacidade de Carga</th>
+          <th>Nivel de bateria</th>
+          <th>Funções</th>
+        </tr>
+      </thead>
+      <tbody id="dados-drone-tabela">
+          <!--dados dinâmico-->
+      </tbody>
+    </table>
+    <script  type="module" src="../js/script.js"></script>
+  </body>
+</html>
